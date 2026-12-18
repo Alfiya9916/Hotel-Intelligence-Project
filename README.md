@@ -40,4 +40,5 @@ Open to Remote Data Analyst roles.
 
 📧 alfiyasultana18@gmail.com
 🔗 www.linkedin.com/in/alfiya-sultana-99r16Vanity URL name
+## Key Data Insights – Charts
 
