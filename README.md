@@ -44,17 +44,17 @@ Open to Remote Data Analyst roles.
 ## Key Data Insights – Charts
 
 ### 1. Cancellation by Lead Type
-![Cancellation by lead type](Cancellation%20by%20lead%20type.png)
+![Cancellation by lead type.png](Cancellation%20by%20lead%20type.png)
 
 ### 2. Monthly Trend Analysis
-![Monthly trend chart](Monthly%20trend%20chart.png)
+![Monthly trend chart.png](Monthly%20trend%20chart.png)
 
 ### 3. Revenue by Room Type
-![Revenue by room type](Revenue%20by%20room%20type.png)
+![Revenue by room type.png](Revenue%20by%20room%20type.png)
 
 ### 4. Revenue by Guest Type
-![Revenue by guest type](Revenue%20by%20guest%20type.png)
+![Revenue by guest type.png](Revenue%20by%20guest%20type.png)
 
 ### 5. Revenue by Distribution Tier
-![Revenue by distribution tier](Revenue%20by%20distribution%20tier.png)
+![Revenue by distribution tier.png](Revenue%20by%20distribution%20tier.png)
 
