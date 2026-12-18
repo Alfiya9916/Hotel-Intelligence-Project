@@ -40,21 +40,5 @@ Open to Remote Data Analyst roles.
 
 📧 alfiyasultana18@gmail.com
 🔗 www.linkedin.com/in/alfiya-sultana-99r16Vanity URL name
-## Key Data Insights – Charts
-## Key Data Insights – Charts
 
-### 1. Cancellation by Lead Type
-![Cancellation by lead type.png](Cancellation%20by%20lead%20type.png)
-
-### 2. Monthly Trend Analysis
-![Monthly trend chart.png](Monthly%20trend%20chart.png)
-
-### 3. Revenue by Room Type
-![Revenue by room type.png](Revenue%20by%20room%20type.png)
-
-### 4. Revenue by Guest Type
-![Revenue by guest type.png](Revenue%20by%20guest%20type.png)
-
-### 5. Revenue by Distribution Tier
-![Revenue by distribution tier.png](Revenue%20by%20distribution%20tier.png)
 
